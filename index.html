@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ana Ribeiro Imóveis — Imóveis com tour em vídeo na Tijuca e Zona Norte</title>
+  <meta name="description" content="Casas, apartamentos e lançamentos selecionados na Tijuca, Grajaú, Vila Isabel e Maracanã — todos com tour em vídeo real para visitar antes de sair de casa.">
+  <meta name="theme-color" content="#132238">
+  <link rel="canonical" href="https://anaribeiroimoveis.com.br/">
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Ana Ribeiro Imóveis">
+  <meta property="og:title" content="Ana Ribeiro Imóveis — Seu próximo endereço na Tijuca e arredores">
+  <meta property="og:description" content="Todo imóvel com tour em vídeo, para você visitar antes de sair de casa.">
+  <meta property="og:image" content="assets/casa-1-fachada.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon inline SVG (monograma AR em azul-marinho #132238) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23132238'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Arial,sans-serif' font-weight='800' font-size='28' letter-spacing='-1'%3EAR%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Bricolage Grotesque + Figtree + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JSON-LD dinâmico atualizado por rota em js/app.js -->
+  <script id="seo-jsonld" type="application/ld+json"></script>
+</head>
+<body>
+  <a class="skip-link" href="#app-main">Pular para o conteúdo</a>
+
+  <!-- Header fixo da imobiliária -->
+  <header class="site-header" id="site-header"></header>
+
+  <!-- Menu mobile drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" hidden aria-hidden="true"></div>
+
+  <!-- Conteúdo principal renderizado por rota -->
+  <main id="app-main" tabindex="-1"></main>
+
+  <!-- Rodapé institucional -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Modal rápido de WhatsApp / Contato (modo simulação) -->
+  <div class="modal-backdrop" id="wa-modal" hidden role="dialog" aria-modal="true" aria-labelledby="wa-modal-title"></div>
+
+  <!-- Lightbox tela cheia de fotos -->
+  <div class="lightbox" id="photo-lightbox" hidden role="dialog" aria-modal="true" aria-label="Galeria de fotos ampliada"></div>
+
+  <!-- Notificação toast -->
+  <div class="toast" id="site-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/cliente-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
